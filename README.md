@@ -34,6 +34,7 @@ historical events.
 | [Kisagotami and the Mustard Seeds](kisagotami_and_the_mustard_seeds.md) | Buddhist teaching tradition; later *Dhammapada Commentary* | Grief, impermanence, and compassion |
 | [Valmiki and the Birth of Poetry](valmiki_and_the_birth_of_poetry.md) | Sanskrit epic tradition; *Valmiki Ramayana*, Bala Kanda, sargas 1–2 | Compassion, poetry, and storytelling |
 | [Ajamila and Narayana](ajamila_and_narayana.md) | Vaishnava devotional tradition; *Bhagavata Purana*, Canto 6, chapters 1–3 | Devotion, repentance, and accountability |
+| [The Girl Who Solved Riddles Like a Coder](the_girl_who_solved_riddles_like_a_coder.md) | Medieval Indian mathematics; Bhaskaracharya II's *Lilavati* (bee problem, verse 54 as cited in the story) | Fractions, problem-solving, and algorithms |
 
 Section and verse numbering can vary between editions and translations.
 
@@ -45,6 +46,8 @@ These are thematic routes, not a chronological order or ranking of traditions.
 - **Compassion and grief:** read Valmiki, then Kisagotami.
 - **Change and responsibility:** read Ajamila, then discuss what accountability
   means after someone chooses a new path.
+- **Mathematics and problem-solving:** try the Lilavati bee puzzle; identify
+  the unknown, translate each clue into an equation, and check the result.
 
 As you read, consider: What question is each story asking? What comes from its
 source, and what is interpretation? What might you agree or disagree with?
@@ -61,6 +64,7 @@ All current materials are Markdown files in the repository root:
 | `kisagotami_and_the_mustard_seeds.md` | Kisagotami's grief and the mustard-seed teaching |
 | `valmiki_and_the_birth_of_poetry.md` | The traditional origin of Valmiki's poetry |
 | `ajamila_and_narayana.md` | Ajamila's call to Narayana and spiritual renewal |
+| `the_girl_who_solved_riddles_like_a_coder.md` | Lilavati and a bee-counting problem from Bhaskaracharya II's mathematics |
 
 ## Adding to the collection
 
