@@ -1,8 +1,9 @@
 # Learn Beyond Theory
 
-An approachable collection connecting you with ideas, stories, and ways
-of life from ancient Bhaarat. Read each story as an invitation to explore its
-source, ask questions, and consider what the ideas might mean today.
+An approachable collection connecting you with the history, ideas, stories,
+and ways of life of Bhaarat across different periods. Read each story as an
+invitation to explore its sources, ask questions, and consider what its ideas
+might mean today.
 
 ## Contents
 
@@ -30,11 +31,14 @@ historical events.
 | Story | Tradition and source | Explore |
 |---|---|---|
 | [The Girl Who Out-Questioned the Wisest Sage](the_girl_who_out_questioned_the_wisest_sage.md) | Upanishadic philosophy; *Brihadaranyaka Upanishad* 3.6 and 3.8 | Inquiry, courage, and the imperishable |
+| [Maitreyi: The Girl Who Chose Wisdom Over Gold](maitreyi_the_girl_who_chose_wisdom_over_gold.md) | Upanishadic philosophy; *Brihadaranyaka Upanishad* 2.4.2–3 | Knowledge, wealth, and immortality |
 | [Nachiketa and the Question Death Could Not Avoid](nachiketa_and_the_question_death_could_not_avoid.md) | Upanishadic philosophy; *Katha Upanishad* 1.1–1.3 | Death, discernment, and lasting good |
 | [Kisagotami and the Mustard Seeds](kisagotami_and_the_mustard_seeds.md) | Buddhist teaching tradition; later *Dhammapada Commentary* | Grief, impermanence, and compassion |
 | [Valmiki and the Birth of Poetry](valmiki_and_the_birth_of_poetry.md) | Sanskrit epic tradition; *Valmiki Ramayana*, Bala Kanda, sargas 1–2 | Compassion, poetry, and storytelling |
 | [Ajamila and Narayana](ajamila_and_narayana.md) | Vaishnava devotional tradition; *Bhagavata Purana*, Canto 6, chapters 1–3 | Devotion, repentance, and accountability |
 | [The Girl Who Solved Riddles Like a Coder](the_girl_who_solved_riddles_like_a_coder.md) | Medieval Indian mathematics; Bhaskaracharya II's *Lilavati* (bee problem, verse 54 as cited in the story) | Fractions, problem-solving, and algorithms |
+| [Rani Laxmibai: The Brave Girl Who Became the Queen of Jhansi](rani_laxmibai_the_brave_girl_who_became_the_queen_of_jhansi.md) | 19th-century history; the story cites Subhadra Kumari Chauhan's poem *Jhansi Ki Rani* but no historical sources | Leadership, resistance, and courage |
+| [Ahilyabai Holkar: The Architect and Builder of Good Governance](ahilyabai_holkar_the_architect_and_builder_of_good_governance.md) | 18th-century Malwa history; historical sources are not cited in the story yet | Governance, public works, and leadership |
 
 Section and verse numbering can vary between editions and translations.
 
@@ -43,6 +47,8 @@ Section and verse numbering can vary between editions and translations.
 These are thematic routes, not a chronological order or ranking of traditions.
 
 - **Questions and discernment:** read Gargi, then Nachiketa.
+- **Women in philosophy and public life:** read Gargi and Maitreyi, then
+  compare their stories with those of Rani Laxmibai and Ahilyabai Holkar.
 - **Compassion and grief:** read Valmiki, then Kisagotami.
 - **Change and responsibility:** read Ajamila, then discuss what accountability
   means after someone chooses a new path.
@@ -60,11 +66,14 @@ All current materials are Markdown files in the repository root:
 |---|---|
 | `README.md` | Project introduction, catalog, and navigation |
 | `the_girl_who_out_questioned_the_wisest_sage.md` | Gargi and Yajnavalkya |
+| `maitreyi_the_girl_who_chose_wisdom_over_gold.md` | Maitreyi's dialogue with Yajnavalkya |
 | `nachiketa_and_the_question_death_could_not_avoid.md` | Nachiketa's encounter with Yama |
 | `kisagotami_and_the_mustard_seeds.md` | Kisagotami's grief and the mustard-seed teaching |
 | `valmiki_and_the_birth_of_poetry.md` | The traditional origin of Valmiki's poetry |
 | `ajamila_and_narayana.md` | Ajamila's call to Narayana and spiritual renewal |
 | `the_girl_who_solved_riddles_like_a_coder.md` | Lilavati and a bee-counting problem from Bhaskaracharya II's mathematics |
+| `rani_laxmibai_the_brave_girl_who_became_the_queen_of_jhansi.md` | Rani Laxmibai and the defense of Jhansi |
+| `ahilyabai_holkar_the_architect_and_builder_of_good_governance.md` | Ahilyabai Holkar's rule and public works |
 
 ## Adding to the collection
 
