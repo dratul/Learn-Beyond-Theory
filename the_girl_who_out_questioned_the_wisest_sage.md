@@ -1,10 +1,14 @@
 # The Girl Who Out-Questioned the Wisest Sage
 
+*A student-friendly creative retelling of the Gargi-Yajnavalkya dialogues in
+the Brihadaranyaka Upanishad. The conversations are drawn from the source;
+descriptions, dialogue, and dramatic details are retold rather than quoted.*
+
 Long ago, in the ancient kingdom of Mithila, there lived a girl who couldn’t stop asking *"Why?"*
 
 Her name was **Gargi**. While other children played with clay toys in the courtyards, young Gargi sat quietly under the shade of giant banyan trees, listening to her father, the great sage Vachaknu, chant ancient verses. She didn’t just memorize the hymns—she wanted to know how the stars stayed in the sky, why rivers flowed to the sea, and what invisible thread held the entire universe together. 
 
-By the time she grew up, Gargi wasn’t just a scholar; she was a **Brahmavadini**—a fearless seeker of truth whose own hymns were so brilliant they were woven into the sacred Vedas. Even though she was a woman in an era dominated by male scholars, everyone called her **Rishi Gargi** out of sheer respect for her towering intellect.
+By the time she grew up, Gargi was known as a **Brahmavadini**—a woman devoted to inquiry into ultimate reality. She became one of the most memorable questioners in the Upanishadic discussions preserved in the Brihadaranyaka Upanishad.
 
 ---
 
@@ -70,11 +74,12 @@ She bowed gracefully to the sage and took her seat, leaving the entire royal cou
 
 ---
 
-Centuries later, Gargi’s fearless questions were preserved forever in the **Brihadaranyaka Upanishad**, standing alongside great women like **Maitreyi**, **Lilavati**, and **Anusuya**. King Janaka’s court proved a timeless truth captured in the ancient Sanskrit verse of the **Manusmriti (3.56)**:
+Gargi's exchanges with Yajnavalkya appear in the **Brihadaranyaka Upanishad
+(3.6 and 3.8)**. The first passage follows her questions about what the world
+is "woven" upon; the second asks about the imperishable reality underlying
+existence. These are philosophical dialogues in an ancient text, not a
+verbatim transcript of a historical debate.
 
-> **“यत्र नार्यस्तु पूज्यन्ते रमन्ते तत्र देवताः ।**  
-> **यत्रैतास्तु न पूज्यन्ते सर्वास्तत्राफलाः क्रियाः ।।”**
->
-> *"Where women are honored and respected, there the divine rejoices; where they are not honored, all efforts remain fruitless."*
-
-Gargi’s story reminds every young girl today: **never be afraid to raise your hand, never shrink away from a crowded room, and never stop asking "Why?"—because when girls are encouraged to seek wisdom, the whole world shines brighter.**
+Gargi’s story can prompt students to ask: **What makes a question worth
+pursuing? How do we recognize the limits of what we know? And how can a
+conversation help us think more deeply?**
