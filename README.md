@@ -76,7 +76,8 @@ New entries should:
    reflection or discussion questions.
 4. Treat uncertainty and historical context carefully; avoid presenting
    contested claims as settled fact.
-5. Add the new file to the story catalog and repository map above.
+5. Whenever a story is added, renamed, moved, or removed, update the story
+   catalog and repository map above in the same change.
 
 The collection aims to include diverse schools of thought and areas of
 knowledge—including philosophy, literature, mathematics, science, arts, and
