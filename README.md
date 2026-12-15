@@ -1,7 +1,7 @@
 # Learn Beyond Theory
 
-An approachable collection connecting students with ideas, stories, and ways
-of life from ancient India. Read each story as an invitation to explore its
+An approachable collection connecting you with ideas, stories, and ways
+of life from ancient Bhaarat. Read each story as an invitation to explore its
 source, ask questions, and consider what the ideas might mean today.
 
 ## Contents
@@ -14,7 +14,7 @@ source, ask questions, and consider what the ideas might mean today.
 
 ## About this repository
 
-This is a growing collection of student-friendly retellings and learning
+This is a growing collection of retellings and learning
 prompts, not a textbook or a complete history of India. It includes material
 from different traditions and periods. A story may be philosophical,
 devotional, epic, or part of a later teaching tradition; these categories
